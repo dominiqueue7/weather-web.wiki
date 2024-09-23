@@ -5,7 +5,7 @@
 
 # prod 환경 설정
 
-- 리버스 프록시 설정  
+- reverse proxy 설정  
 nginx 기준  
 ```shell
     location /api/current/ {
